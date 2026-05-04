@@ -6,6 +6,11 @@
   box-sizing: border-box;
 }
 
+html {
+  zoom: 0.8;
+  transform-origin: top center;
+}
+
 html,
 body,
 #root {
