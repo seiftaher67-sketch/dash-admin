@@ -28,7 +28,7 @@ function PaymentStatus({ status }) {
 function PaymentsPage() {
   return (
     <section className="relative min-h-[calc(100vh-96px)] bg-white pt-[106px] text-[#050505]" dir="rtl">
-      <button type="button" className="absolute right-0 top-[143px] flex h-[62px] w-[222px] items-center justify-center gap-[18px] rounded-[8px] bg-[#075bbf] text-[22px] font-extrabold leading-none text-white">
+      <button type="button" className="absolute left-0 top-[129px] flex h-[62px] w-[222px] items-center justify-center gap-[18px] rounded-[8px] bg-[#075bbf] text-[22px] font-extrabold leading-none text-white">
         <span>إعادة تعيين</span>
         <SmallIcon className="h-8 w-8">
           <path d="M20 12a8 8 0 1 1-2.35-5.65" />
@@ -36,18 +36,18 @@ function PaymentsPage() {
         </SmallIcon>
       </button>
 
-      <section className="absolute left-0 right-[645px] top-[76px] grid grid-cols-[minmax(520px,1fr)_405px] items-end gap-[38px]">
+      <section className="absolute right-0 top-[76px] grid grid-cols-[560px_405px] items-end gap-[28px]">
         <label className="flex flex-col gap-[20px]">
-          <span className="text-[23px] font-extrabold leading-none">البحث</span>
-          <div className="flex h-[62px] flex-row-reverse items-center justify-start gap-[22px] rounded-[15px] border border-[#e5e7ec] bg-[#fdfdfd] px-[21px] text-[#c8c8c8]">
-            <span className="text-[21px] font-medium">أبحث بالاسم المستأجر، العقار أو رقم الحجز ...</span>
+          <span className="text-center text-[23px] font-extrabold leading-none">البحث</span>
+          <div className="flex h-[62px] w-full flex-row-reverse items-center justify-center gap-[16px] rounded-[15px] border border-[#e5e7ec] bg-[#fdfdfd] px-[20px] text-[#c8c8c8]">
+            <span className="min-w-0 truncate text-[18px] font-medium">أبحث بالاسم المستأجر، العقار أو رقم الحجز ...</span>
             {iconFor('search', 'h-[42px] w-[42px]')}
           </div>
         </label>
 
         <label className="flex flex-col gap-[20px]">
-          <span className="text-[23px] font-extrabold leading-none">حالة الدفع</span>
-          <button type="button" className="flex h-[62px] items-center justify-between rounded-[15px] border border-[#e5e7ec] bg-[#fdfdfd] px-[20px] text-[21px] font-medium text-[#4a4a4a]">
+          <span className="text-center text-[23px] font-extrabold leading-none">حالة الدفع</span>
+          <button type="button" className="flex h-[62px] w-full items-center justify-center gap-[72px] rounded-[15px] border border-[#e5e7ec] bg-[#fdfdfd] px-[20px] text-[21px] font-medium text-[#4a4a4a]">
             <span>⌄</span>
             <span>جميع الحالات</span>
           </button>

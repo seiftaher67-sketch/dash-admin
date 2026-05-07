@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -7,8 +9,8 @@
 }
 
 html {
-  zoom: 0.8;
-  transform-origin: top center;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 html,
@@ -22,6 +24,8 @@ body {
   margin: 0;
   background: #ffffff;
   color: #111111;
+  font-family: 'Cairo', Arial, sans-serif;
+  overflow-x: hidden;
 }
 
 button,
@@ -34,4 +38,233 @@ input,
 select,
 textarea {
   direction: rtl;
+}
+
+img,
+svg,
+canvas {
+  max-width: 100%;
+}
+
+table {
+  min-width: 1060px;
+}
+
+main section:has(> table),
+main section:has(table) {
+  overflow-x: auto;
+}
+
+.admin-content-shell {
+  max-width: 100%;
+}
+
+@media (max-width: 1536px) {
+  .admin-content-shell {
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+  }
+}
+
+@media (max-width: 1280px) {
+  .admin-sidebar {
+    width: 96px !important;
+  }
+
+  .admin-sidebar-nav {
+    gap: 16px !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .admin-sidebar-nav button {
+    height: 58px !important;
+    width: 58px !important;
+    justify-content: center !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .admin-sidebar-nav button span:first-child:not(:last-child),
+  .admin-sidebar .text-right {
+    display: none !important;
+  }
+
+  .admin-sidebar-toggle {
+    display: none !important;
+  }
+
+  .admin-main,
+  .admin-topbar-inner {
+    margin-right: 96px !important;
+  }
+
+  .admin-topbar-search {
+    left: auto !important;
+    width: min(48vw, 520px) !important;
+    transform: none !important;
+  }
+
+  .admin-content-shell {
+    padding-left: 32px !important;
+    padding-right: 32px !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .admin-topbar {
+    height: 88px !important;
+  }
+
+  .admin-topbar-inner {
+    gap: 18px;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
+  .admin-topbar-search {
+    position: relative !important;
+    left: auto !important;
+    width: min(44vw, 420px) !important;
+  }
+
+  .admin-main {
+    padding-top: 112px !important;
+  }
+
+  .admin-content-shell {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
+  .admin-content-shell > section[class*="relative"] > section[class*="grid"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .admin-content-shell > section[class*="relative"] > [class*="absolute"][class*="top-"] {
+    position: static !important;
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-topbar {
+    height: auto !important;
+  }
+
+  .admin-topbar-inner {
+    min-height: 82px;
+    margin-right: 0 !important;
+    flex-wrap: wrap;
+    justify-content: center !important;
+    padding: 14px 16px !important;
+  }
+
+  .admin-topbar-actions {
+    order: 2;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .admin-topbar-search {
+    order: 1;
+    width: 100% !important;
+  }
+
+  .admin-topbar-search input {
+    height: 54px !important;
+    font-size: 18px !important;
+  }
+
+  .admin-sidebar {
+    top: auto !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 78px !important;
+    border-left: 0 !important;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .admin-sidebar > div {
+    padding: 8px 10px !important;
+  }
+
+  .admin-sidebar img[alt="KeyDar"],
+  .admin-sidebar > div > div:last-child {
+    display: none !important;
+  }
+
+  .admin-sidebar-nav {
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: space-around;
+    gap: 8px !important;
+    padding: 0 !important;
+  }
+
+  .admin-sidebar-nav button {
+    height: 52px !important;
+    width: 52px !important;
+    min-width: 52px;
+  }
+
+  .admin-main {
+    margin-right: 0 !important;
+    padding-top: 150px !important;
+  }
+
+  .admin-content-shell {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+    padding-bottom: 104px !important;
+  }
+
+  main h1 {
+    font-size: 26px !important;
+  }
+
+  main h2 {
+    font-size: 22px !important;
+  }
+
+  main button,
+  main input,
+  main select {
+    max-width: 100%;
+  }
+
+  table {
+    min-width: 920px;
+  }
+}
+
+@media (max-width: 560px) {
+  .admin-main {
+    padding-top: 170px !important;
+  }
+
+  .admin-topbar-actions button {
+    height: 48px !important;
+    min-width: 48px;
+    font-size: 17px !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .admin-content-shell {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  .fixed.inset-0.z-50 {
+    align-items: flex-start !important;
+    padding: 18px 10px !important;
+  }
+
+  .fixed.inset-0.z-50 > div {
+    max-width: 100% !important;
+    border-radius: 18px !important;
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
 }
